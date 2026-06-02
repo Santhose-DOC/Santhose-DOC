@@ -1,53 +1,43 @@
-💫 About Me
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:1a1b27,100:24283b&text=Santhose%20Arockiaraj%20J&fontColor=7aa2f7&fontSize=55&fontAlignY=40&desc=AI%20Engineer%20in%20Progress%20%7C%20Data%20Science%20Student%20%7C%20Open%20Source%20Developer&descAlignY=60"/> <h1 align="center">Hi 👋, I'm Santhose Arockiaraj J</h1> <h3 align="center"> Artificial Intelligence & Data Science Student • Machine Learning Enthusiast • AI Builder </h3> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+Student;Machine+Learning+Engineer+in+Progress;Building+AI+Applications+with+Python;Exploring+Deep+Learning+and+LLMs;Open+Source+Contributor;140%2B+Repositories+on+GitHub" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=Santhose-DOC&label=Profile+Views&color=7aa2f7&style=for-the-badge"/> </p>
+🚀 About Me
 class SanthoseArockiaraj:
 
-    def __init__(self):
-        self.name = "Santhose Arockiaraj J"
-        self.role = "AI & Data Science Student"
-        self.college = "Saveetha Engineering College"
-        self.graduation = 2028
+    name = "Santhose Arockiaraj J"
 
-    skills = [
+    education = {
+        "degree": "B.Tech Artificial Intelligence & Data Science",
+        "college": "Saveetha Engineering College",
+        "graduation": 2028
+    }
+
+    interests = [
         "Artificial Intelligence",
         "Machine Learning",
         "Deep Learning",
-        "Data Science",
         "Computer Vision",
+        "Data Science",
         "Generative AI",
-        "CUDA Programming",
-        "Web Development"
+        "Agentic AI"
     ]
 
     currently_learning = [
-        "LLMs",
-        "Agentic AI",
-        "Deep Learning",
+        "Large Language Models",
+        "CrewAI",
         "MLOps",
-        "Advanced Data Analytics"
+        "Advanced Deep Learning",
+        "AI Agents"
     ]
 
-    fun_fact = "I love building AI projects and solving real-world problems 🚀"
+    motto = "Learn • Build • Share • Repeat"
 🌐 Connect With Me
-🛠️ Tech Stack
+<p align="left"> <a href="https://github.com/Santhose-DOC"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> <a href="https://www.linkedin.com/in/santhose-arockiaraj-j-69275a252/"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="mailto:santhoseajms@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/> </a> </p>
+💻 Tech Stack
 Languages
 
+Tamil
+English
 
-
-
-
-
-
-
-AI / ML
-
-
-
-
-
-
-
-
-Web Development
+AI / Data Science
 
 
 
@@ -56,7 +46,9 @@ Web Development
 
 
 
-Tools
+
+
+Development
 
 
 
@@ -65,108 +57,84 @@ Tools
 
 
 
-🚀 Featured Projects
-Project	Domain	Tech
-AI Assistant using CrewAI	Agentic AI	CrewAI, Python
-Spam Detection System	Machine Learning	Logistic Regression
-Face Detection using CUDA	Computer Vision	CUDA, PCA
-Customer Segmentation	Unsupervised Learning	K-Means
-Employee Churn Prediction	Classification	Decision Trees
-Salary Prediction	Regression	Decision Trees
-Habit Tracker	Full Stack	HTML, CSS, JS
-ChatStudy	Educational Platform	Web Development
-🧠 Artificial Intelligence Portfolio
+
+
+🌟 Featured Projects
+🤖 AI Assistant using CrewAI
+
+Multi-agent AI assistant built using CrewAI for task automation and intelligent workflows.
+
+📧 Spam Detection using Logistic Regression
+
+Machine Learning model that classifies spam and non-spam messages with high accuracy.
+
+👁️ Face Detection using CUDA & PCA
+
+GPU-accelerated image processing and face detection system using CUDA.
+
+📊 Customer Segmentation using K-Means
+
+Unsupervised learning project for customer behavior analysis and clustering.
+
+🌳 Employee Churn Prediction
+
+Decision Tree-based machine learning solution for employee retention analysis.
+
+🧠 Areas of Expertise
+<table> <tr> <td>
+Artificial Intelligence
 Search Algorithms
-A* Search
-Minimax Search
-Alpha-Beta Pruning
-Hill Climbing
-Classical Planning
-Wumpus World
-Cryptarithmetic Problem
-Depth First Search
+Neural Networks
 Machine Learning
-Logistic Regression
-Linear Regression
-Multivariate Regression
-SGD Classifier
-SGD Regressor
-Decision Tree Classifier
-Decision Tree Regressor
-Support Vector Machine
-K-Means Clustering
 Deep Learning
-Neural Network Experiments
-AI Laboratory Projects
-Advanced AI Implementations
-⚡ CUDA & Parallel Computing
-Face Detection using CUDA
-Matrix Multiplication using CUDA
-Matrix Addition with Unified Memory
-Matrix Transposition using Shared Memory
-Parallel Reduction Techniques
-GPU Array Summation
-🌐 Networking & Operating Systems
-TCP Chat Application
-TCP File Transfer
-Sliding Window Protocol
-Stop and Wait Protocol
+Computer Vision
+</td> <td>
+Data Science
+Data Analysis
+Predictive Modeling
+Classification
+Regression
+Clustering
+</td> </tr> <tr> <td>
+Systems
+Linux Programming
+Operating Systems
 Socket Programming
-Linux IPC
-Linux Process Management
-Shell Scripting
-ARP / RARP Protocol
-📡 IoT & Embedded Systems
-ESP32 Sensor Monitoring
-ThingSpeak Cloud Integration
-Soil Moisture Monitoring
-Distance Monitoring
-Light Intensity Monitoring
-IoT Relay Control
-Arduino LED Control
-🗄️ Database Projects
-Hospital Management System
-Railway Reservation System
-Library Management System
-ATM Banking System
-Online Examination System
-Course Registration System
-📈 GitHub Statistics
+Computer Networks
+CUDA Computing
+</td> <td>
+Development
+Web Applications
+React Projects
+MongoDB
+Git & GitHub
+Open Source
+</td> </tr> </table>
+📊 GitHub Analytics
+<p align="center"> <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Santhose-DOC&show_icons=true&theme=tokyonight&bg_color=0d1117&hide_border=true"/> <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Santhose-DOC&layout=compact&theme=tokyonight&bg_color=0d1117&hide_border=true"/> </p>
 🔥 GitHub Streak
+<p align="center"> <img src="https://streak-stats.demolab.com?user=Santhose-DOC&theme=tokyonight-duo&background=0d1117&hide_border=true"/> </p>
 🏆 GitHub Trophies
-📊 Contribution Graph
-🎯 Current Focus
+<p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=Santhose-DOC&theme=tokyonight&no-frame=true&row=2&column=4"/> </p>
+📈 Contribution Graph
+<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Santhose-DOC&theme=tokyo-night&bg_color=0d1117&hide_border=true"/> </p>
+🎯 2026 Goals
+🚀 Build Production-Level AI Applications
+🤖 Master Agentic AI & LLMs
+🧠 Strengthen Deep Learning Knowledge
+🌟 Contribute More to Open Source
+📚 Publish More AI Projects
+💼 Secure AI/ML Internship Opportunities
+📫 Reach Me
 
-✅ Generative AI
+📧 santhoseajms@gmail.com
 
-✅ Agentic AI Applications
+💼 LinkedIn: www.linkedin.com/in/santhose-arockiaraj-j-69275a252
 
-✅ Deep Learning
+💻 GitHub: github.com/Santhose-DOC
 
-✅ Computer Vision
+<div align="center">
+⭐ "Building intelligent solutions through AI, one project at a time."
+</div> <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1a1b27,100:24283b"/>
 
-✅ CUDA Programming
-
-✅ Full Stack Development
-
-✅ Open Source Contributions
-
-📚 Education
-
-🎓 B.Tech – Artificial Intelligence & Data Science
-
-🏫 Saveetha Engineering College
-
-📅 Expected Graduation: 2028
-
-📫 Contact
-
-📧 Email: santhoseajms@gmail.com
-
-💼 LinkedIn: https://www.linkedin.com/in/santhose-arockiaraj-j-69275a252/
-
-💻 GitHub: https://github.com/Santhose-DOC
-
-⭐ Thanks for visiting my profile!
-
-"Building AI solutions today for a smarter tomorrow."
+This version is much closer to the quality of top GitHub profiles because it focuses on your AI/Data Science identity, highlights your strongest projects, and avoids overwhelming visitors with hundreds of repository names.
