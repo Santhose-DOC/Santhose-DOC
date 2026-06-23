@@ -29,10 +29,13 @@ class SanthoseArockiaraj:
     ]
 
     motto = "Learn • Build • Share • Repeat"
-🌐 Connect With Me
+
+### 🌐 Connect With Me
 <p align="left"> <a href="https://github.com/Santhose-DOC"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> <a href="https://www.linkedin.com/in/santhose-arockiaraj-j-69275a252/"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="mailto:santhoseajms@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/> </a> </p>
-💻 Tech Stack
-Languages
+
+
+### 💻 Tech Stack
+#### Languages
 
 Tamil
 English
@@ -59,28 +62,28 @@ Development
 
 
 
-🌟 Featured Projects
-🤖 AI Assistant using CrewAI
+## 🌟 Featured Projects
+### 🤖 AI Assistant using CrewAI
 
 Multi-agent AI assistant built using CrewAI for task automation and intelligent workflows.
 
-📧 Spam Detection using Logistic Regression
+### 📧 Spam Detection using Logistic Regression
 
 Machine Learning model that classifies spam and non-spam messages with high accuracy.
 
-👁️ Face Detection using CUDA & PCA
+### 👁️ Face Detection using CUDA & PCA
 
 GPU-accelerated image processing and face detection system using CUDA.
 
-📊 Customer Segmentation using K-Means
+### 📊 Customer Segmentation using K-Means
 
 Unsupervised learning project for customer behavior analysis and clustering.
 
-🌳 Employee Churn Prediction
+### 🌳 Employee Churn Prediction
 
 Decision Tree-based machine learning solution for employee retention analysis.
 
-🧠 Areas of Expertise
+## 🧠 Areas of Expertise
 <table> <tr> <td>
 Artificial Intelligence
 Search Algorithms
@@ -110,15 +113,21 @@ MongoDB
 Git & GitHub
 Open Source
 </td> </tr> </table>
-📊 GitHub Analytics
+
+## 📊 GitHub Analytics
+
 <p align="center"> <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Santhose-DOC&show_icons=true&theme=tokyonight&bg_color=0d1117&hide_border=true"/> <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Santhose-DOC&layout=compact&theme=tokyonight&bg_color=0d1117&hide_border=true"/> </p>
-🔥 GitHub Streak
+
+## 🔥 GitHub Streak
+
 <p align="center"> <img src="https://streak-stats.demolab.com?user=Santhose-DOC&theme=tokyonight-duo&background=0d1117&hide_border=true"/> </p>
-🏆 GitHub Trophies
+
+## 🏆 GitHub Trophies
 <p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=Santhose-DOC&theme=tokyonight&no-frame=true&row=2&column=4"/> </p>
-📈 Contribution Graph
+### 📈 Contribution Graph
 <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Santhose-DOC&theme=tokyo-night&bg_color=0d1117&hide_border=true"/> </p>
-🎯 2026 Goals
+
+## 🎯 2026 Goals
 🚀 Build Production-Level AI Applications
 🤖 Master Agentic AI & LLMs
 🧠 Strengthen Deep Learning Knowledge
@@ -129,9 +138,9 @@ Open Source
 
 📧 santhoseajms@gmail.com
 
-💼 LinkedIn: www.linkedin.com/in/santhose-arockiaraj-j-69275a252
+#### 💼 LinkedIn: www.linkedin.com/in/santhose-arockiaraj-j-69275a252
 
-💻 GitHub: github.com/Santhose-DOC
+#### 💻 GitHub: github.com/Santhose-DOC
 
 <div align="center">
 ⭐ "Building intelligent solutions through AI, one project at a time."
