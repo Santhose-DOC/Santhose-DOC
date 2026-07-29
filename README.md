@@ -145,5 +145,3 @@ Open Source
 <div align="center">
 ⭐ "Building intelligent solutions through AI, one project at a time."
 </div> <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1a1b27,100:24283b"/>
-
-This version is much closer to the quality of top GitHub profiles because it focuses on your AI/Data Science identity, highlights your strongest projects, and avoids overwhelming visitors with hundreds of repository names.
