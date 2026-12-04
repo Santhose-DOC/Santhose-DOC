@@ -79,14 +79,10 @@ class SanthoseArockiaraj:
 ## 🔥 GitHub Streak
  
 <p align="center"> <img src="https://streak-stats.demolab.com?user=Santhose-DOC&theme=tokyonight-duo&background=0d1117&hide_border=true&currStreakNum=FF8C00&sideNums=FF8C00&ring=FF8C00&fire=FF8C00"/> </p>
-<!-- Trophy service is offline; hidden for now
 
-## 🏆 GitHub Trophies
-<p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=Santhose-DOC&theme=tokyonight&no-frame=true&row=2&column=4"/> </p>
+### 📈 Contribution Graph<h3>
 
--->
-### 📈 Contribution Graph
-<p align="center"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Santhose-DOC&theme=solarized_dark"/> </p>
+<p align="center"> <img src="https://ghchart.rshah.org/FF8C00/Santhose-DOC" width="100%" alt="Contribution chart"/> </p>
 
 ## 🎯 2026 Goals
  
